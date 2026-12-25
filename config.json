@@ -1,0 +1,57 @@
+{
+  "verificationChannelId": "1585674534432932150",
+  "verificationReviewChannelId": "1585673854708088873",
+  "modLogChannelId": "1585673993120260159",
+  "welcomeChannelId": "1548128563692052666",
+  "leaveChannelId": "1548128563692052666",
+  "verifiedRoleIds": [1548128560890380332],
+  "unverifiedRoleId": "1585674465176453160",
+
+  "status": {
+    "enabled": true,
+    "onlineStatus": "online",
+    "afk": false,
+    "rotate": true,
+    "rotateIntervalSeconds": 25,
+    "showNowPlaying": true,
+    "nowPlaying": {
+      "type": "Listening",
+      "text": "🎵 {track}",
+      "onlineStatus": "online"
+    },
+    "activities": [
+      {
+        "type": "Watching",
+        "text": "{members} members across {servers} server(s)",
+        "status": "online"
+      },
+      {
+        "type": "Listening",
+        "text": "/play | {playing} player(s) active",
+        "status": "online"
+      },
+      {
+        "type": "Custom",
+        "text": "Ping: {ping}ms • Uptime: {uptime}",
+        "status": "idle"
+      },
+      {
+        "type": "Playing",
+        "text": "/help • {commands} commands",
+        "status": "dnd"
+      }
+    ]
+  },
+
+  "music": {
+    "defaultVolume": 80,
+    "maxVolume": 200,
+    "maxQueueSize": 100,
+    "leaveOnEndSeconds": 60,
+    "leaveOnEmptySeconds": 30,
+    "selfDeaf": true,
+    "djRoleId": "",
+    "showButtons": true,
+    "autoDeleteOldNowPlaying": true
+  }
+}
